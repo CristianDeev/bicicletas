@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0a0a0a"/>
+  <title>XplosiveBike — Libera tu Potencial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=Barlow+Condensed:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="noise"></div>
+
+  <!-- ===== MENÚ MÓVIL FULLSCREEN ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mm-bg-lines"><span></span><span></span><span></span></div>
+    <nav class="mm-nav">
+      <a class="mm-link" href="#productos" data-n="01">PRODUCTOS</a>
+      <a class="mm-link" href="#categorias" data-n="02">CATEGORÍAS</a>
+      <a class="mm-link" href="#contacto" data-n="03">CONTACTO</a>
+      <a class="mm-link mm-wa" href="https://wa.me/573136988660" target="_blank" data-n="04">WHATSAPP ⚡</a>
+    </nav>
+    <div class="mm-footer">
+      <span>@xplosivebikes</span><span>Cali, Colombia</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-x">X</span><span class="logo-rest">PLOSIVE</span><span class="logo-bike">BIKE</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#productos">PRODUCTOS</a></li>
+      <li><a href="#categorias">CATEGORÍAS</a></li>
+      <li><a href="#contacto">CONTACTO</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="search-toggle" id="searchToggle" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="cart-btn" id="cartToggle" aria-label="Carrito">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <a href="https://wa.me/573136988660" class="whatsapp-btn" target="_blank">WA</a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== BARRA DE BÚSQUEDA ===== -->
+  <div class="search-bar-wrap" id="searchBarWrap">
+    <div class="search-inner">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="searchInput" placeholder="Busca tu bici, casco, accesorio..." autocomplete="off"/>
+      <button class="search-clear" id="searchClear">✕</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-lines"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="hero-content">
+      <div class="hero-tag">⚡ Cali, Colombia</div>
+      <h1 class="hero-title">
+        <span class="title-line">LIBERA</span>
+        <span class="title-line accent">TU</span>
+        <span class="title-line">POTENCIAL</span>
+      </h1>
+      <p class="hero-sub">Bicicletas · Accesorios · Uniformes · Carbono</p>
+      <div class="hero-cta">
+        <a href="#productos" class="btn-primary magnetic">VER CATÁLOGO</a>
+        <a href="https://wa.me/573136988660" class="btn-ghost" target="_blank">ASESORÍA →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="hero-stat-num" id="statBikes">22+</span><span class="hero-stat-label">PRODUCTOS</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">5163</span><span class="hero-stat-label">SEGUIDORES</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">332</span><span class="hero-stat-label">PUBLICACIONES</span></div>
+      </div>
+    </div>
+    <div class="hero-bike-visual">
+      <div class="bike-ring ring-1"></div>
+      <div class="bike-ring ring-2"></div>
+      <div class="bike-ring ring-3"></div>
+      <svg class="hero-gear" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#F5C800" stroke-width="3">
+          <circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="55"/><circle cx="100" cy="100" r="15"/>
+          <rect x="93" y="12" width="14" height="22" rx="4"/>
+          <rect x="93" y="166" width="14" height="22" rx="4"/>
+          <rect x="12" y="93" width="22" height="14" rx="4"/>
+          <rect x="166" y="93" width="22" height="14" rx="4"/>
+          <rect x="35" y="32" width="14" height="22" rx="4" transform="rotate(45 42 43)"/>
+          <rect x="149" y="32" width="14" height="22" rx="4" transform="rotate(-45 156 43)"/>
+          <rect x="35" y="146" width="14" height="22" rx="4" transform="rotate(-45 42 157)"/>
+          <rect x="149" y="146" width="14" height="22" rx="4" transform="rotate(45 156 157)"/>
+        </g>
+      </svg>
+      <div class="speed-lines"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="hero-scroll-hint"><span class="scroll-text">SCROLL</span><span class="scroll-bar"></span></div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>MTB ·</span><span>RUTA ·</span><span>CARBONO ·</span><span>UNIFORMES ·</span><span>CASCOS ·</span><span>ACCESORIOS ·</span><span>CALI ·</span><span>XPLOSIVEBIKE ·</span>
+      <span>MTB ·</span><span>RUTA ·</span><span>CARBONO ·</span><span>UNIFORMES ·</span><span>CASCOS ·</span><span>ACCESORIOS ·</span><span>CALI ·</span><span>XPLOSIVEBIKE ·</span>
+    </div>
+  </div>
+
+  <div class="premium-divider"></div>
+
+  <!-- ===== CATEGORÍAS ===== -->
+  <section class="categorias" id="categorias">
+    <div class="section-header">
+      <span class="section-label">// CATEGORÍAS</span>
+      <h2 class="section-title">TODO PARA TU <span class="accent">RODADA</span></h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card" data-filter="bicicleta"><div class="cat-bg" style="background-image:url('https://images.unsplash.com/photo-1544191696-102dbdaeeaa0?w=800&q=80')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">01</span><h3>MTB</h3><p>Conquista cualquier terreno</p><span class="cat-arrow">→</span></div></div>
+      <div class="cat-card" data-filter="bicicleta"><div class="cat-bg" style="background-image:url('/assets/ruta.jpg')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">02</span><h3>RUTA</h3><p>Velocidad sin límites</p><span class="cat-arrow">→</span></div></div>
+      <div class="cat-card" data-filter="casco"><div class="cat-bg" style="background-image:url('/assets/cascos.jpg')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">03</span><h3>CASCOS</h3><p>Protección de élite</p><span class="cat-arrow">→</span></div></div>
+      <div class="cat-card" data-filter="accesorio"><div class="cat-bg" style="background-image:url('/assets/accesorios.jpg')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">04</span><h3>ACCESORIOS</h3><p>Completa tu equipo</p><span class="cat-arrow">→</span></div></div>
+      <div class="cat-card" data-filter="niños"><div class="cat-bg" style="background-image:url('/assets/niño.jpg')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">05</span><h3>NIÑOS</h3><p>El regalo perfecto</p><span class="cat-arrow">→</span></div></div>
+      <div class="cat-card" data-filter="bicicleta"><div class="cat-bg" style="background-image:url('https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80')"></div><div class="cat-overlay"></div><div class="cat-content"><span class="cat-num">06</span><h3>UNIFORMES</h3><p>Rendimiento + estilo</p><span class="cat-arrow">→</span></div></div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTOS ===== -->
+  <section class="productos" id="productos">
+    <div class="section-header">
+      <span class="section-label">// PRODUCTOS</span>
+      <h2 class="section-title">LO MÁS <span class="accent">XPLOSIVO</span></h2>
+    </div>
+    <div class="filtros-wrap">
+      <button class="filtro-btn active" data-filter="todos">TODOS</button>
+      <button class="filtro-btn" data-filter="bicicleta">BICICLETAS</button>
+      <button class="filtro-btn" data-filter="casco">CASCOS</button>
+      <button class="filtro-btn" data-filter="accesorio">ACCESORIOS</button>
+      <button class="filtro-btn" data-filter="niños">NIÑOS</button>
+    </div>
+    <div class="productos-grid" id="productosGrid">
+      <!-- Todos los prod-card con card-inner/card-front/card-back -->
+    </div>
+  </section>
+
+  <!-- ===== MODAL VISTA RÁPIDA ===== -->
+  <div class="quickview-overlay" id="quickviewOverlay">
+    <div class="quickview-modal" id="quickviewModal">
+      <button class="qv-close" id="qvClose">✕</button>
+      <div class="qv-img-wrap"><img id="qvImg" src="" alt=""/><div class="qv-img-shine"></div></div>
+      <div class="qv-info">
+        <span class="qv-cat" id="qvCat"></span>
+        <h2 class="qv-name" id="qvName"></h2>
+        <div class="qv-rating">
+          <span class="qv-stars" id="qvStars"></span>
+          <span class="qv-reviews" id="qvReviews"></span>
+          <span class="qv-stock" id="qvStock"></span>
+        </div>
+        <p class="qv-desc" id="qvDesc"></p>
+        <div class="qv-specs-mini" id="qvSpecs"></div>
+        <div class="qv-features" id="qvFeatures"></div>
+        <div class="qv-price" id="qvPrice"></div>
+        <div class="qv-actions">
+          <button class="btn-primary qv-add" id="qvAdd">+ AÑADIR AL CARRITO</button>
+          <a href="https://wa.me/573136988660" class="btn-ghost" target="_blank">Consultar ⚡</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BANNER ===== -->
+  <section class="banner-xpl">
+    <div class="banner-content">
+      <span class="banner-tag">VISÍTANOS FÍSICAMENTE</span>
+      <h2>CARRERA 8 #11-53<br/><span>SANTIAGO DE CALI</span></h2>
+      <a href="https://wa.me/573136988660" class="btn-primary" target="_blank">HABLAR CON UN EXPERTO ⚡</a>
+    </div>
+    <div class="banner-pattern"><div class="hex-grid"></div></div>
+  </section>
+
+  <!-- ===== CARRITO ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header"><h3>TU CARRITO</h3><button class="cart-close" id="cartClose">✕</button></div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty"><div class="empty-icon">⚡</div><p>Tu carrito está vacío</p></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>TOTAL</span><span class="total-amount" id="totalAmount">$0</span></div>
+      <button class="btn-primary btn-checkout" id="checkoutBtn">PAGAR AHORA →</button>
+      <a href="https://wa.me/573136988660" class="btn-ghost btn-wa" target="_blank">O escríbenos por WhatsApp</a>
+    </div>
+  </aside>
+
+  <!-- ===== MODAL PAGO ===== -->
+  <div class="payment-overlay" id="paymentOverlay">
+    <div class="payment-modal" id="paymentModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-header"><h3>FINALIZAR COMPRA</h3><div class="secure-badge">🔒 PAGO SEGURO</div></div>
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="info">1. DATOS</button>
+        <button class="tab-btn" data-tab="pago">2. PAGO</button>
+      </div>
+      <div class="tab-content active" id="tab-info">
+        <div class="form-group"><label>Nombre completo</label><input type="text" placeholder="Tu nombre" class="form-input"/></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="correo@ejemplo.com" class="form-input"/></div>
+        <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="+57 300 000 0000" class="form-input"/></div>
+        <div class="form-group"><label>Ciudad</label><input type="text" placeholder="Cali, Colombia" class="form-input"/></div>
+        <button class="btn-primary btn-full" id="btnNext">CONTINUAR →</button>
+      </div>
+      <div class="tab-content" id="tab-pago">
+        <div class="payment-methods">
+          <div class="pay-method active" data-method="card"><span>💳</span> Tarjeta</div>
+          <div class="pay-method" data-method="pse"><span>🏦</span> PSE</div>
+          <div class="pay-method" data-method="efecty"><span>💵</span> Efecty</div>
+          <div class="pay-method" data-method="nequi"><span>📱</span> Nequi</div>
+        </div>
+        <div id="card-form" class="payment-form-section">
+          <div class="form-group"><label>Número de tarjeta</label><input type="text" placeholder="0000 0000 0000 0000" class="form-input" id="cardNum" maxlength="19"/></div>
+          <div class="form-row">
+            <div class="form-group"><label>Vencimiento</label><input type="text" placeholder="MM/AA" class="form-input" maxlength="5"/></div>
+            <div class="form-group"><label>CVV</label><input type="text" placeholder="123" class="form-input" maxlength="3"/></div>
+          </div>
+          <div class="form-group"><label>Nombre</label><input type="text" placeholder="Como aparece en la tarjeta" class="form-input"/></div>
+        </div>
+        <div id="pse-form" class="payment-form-section" style="display:none">
+          <div class="form-group"><label>Banco</label><select class="form-input"><option>Bancolombia</option><option>Davivienda</option><option>BBVA</option><option>Banco de Bogotá</option></select></div>
+          <div class="form-group"><label>Tipo de persona</label><select class="form-input"><option>Natural</option><option>Jurídica</option></select></div>
+        </div>
+        <div id="efecty-form" class="payment-form-section" style="display:none"><div class="info-box"><p>⚡ Recibirás un código en tu correo. Paga en el punto Efecty más cercano.</p></div></div>
+        <div id="nequi-form" class="payment-form-section" style="display:none">
+          <div class="form-group"><label>Número Nequi</label><input type="tel" placeholder="+57 300 000 0000" class="form-input"/></div>
+          <div class="info-box"><p>📱 Recibirás una notificación push en tu app Nequi.</p></div>
+        </div>
+        <div class="order-summary" id="orderSummary"></div>
+        <button class="btn-primary btn-full btn-pay" id="btnPay">CONFIRMAR PAGO ⚡</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="success-overlay" id="successOverlay">
+    <div class="success-modal">
+      <div class="success-icon">⚡</div>
+      <h3>¡PEDIDO CONFIRMADO!</h3>
+      <p>Pronto te contactaremos para coordinar la entrega</p>
+      <button class="btn-primary" id="successClose">SEGUIR COMPRANDO</button>
+    </div>
+  </div>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="contact-left">
+      <span class="section-label">// ENCUÉNTRANOS</span>
+      <h2>VISÍTANOS <span class="accent">EN CALI</span></h2>
+      <div class="contact-info">
+        <div class="info-item"><span class="info-icon">📍</span><span>Carrera 8 #11-53, Santiago de Cali</span></div>
+        <div class="info-item"><span class="info-icon">📱</span><span>+57 313 698 8660</span></div>
+        <div class="info-item"><span class="info-icon">📸</span><span>@xplosivebikes</span></div>
+      </div>
+      <a href="https://wa.me/573136988660" class="btn-primary" target="_blank">ESCRÍBENOS YA ⚡</a>
+    </div>
+    <div class="contact-right">
+      <div class="map-placeholder">
+        <iframe src="https://maps.google.com/maps?q=Carrera+8+11-53+Cali+Colombia&output=embed" width="100%" height="100%" style="border:0;border-radius:12px;filter:grayscale(1) invert(1) contrast(0.9);" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo"><span class="logo-x">X</span><span class="logo-rest">PLOSIVE</span><span class="logo-bike">BIKE</span></div>
+      <div class="footer-links">
+        <a href="#productos">Productos</a><a href="#categorias">Categorías</a>
+        <a href="https://www.instagram.com/xplosivebikes" target="_blank">Instagram</a>
+        <a href="https://wa.me/573136988660" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 XplosiveBike — Cali, Colombia</span>
+      <span>Hecho con ⚡ para los rodadores</span>
+    </div>
+  </footer>
+
+  <!-- BARRA NAV MÓVIL TIPO APP -->
+  <nav class="mobile-bottom-nav">
+    <a href="#hero" class="mbn-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Inicio</span></a>
+    <a href="#categorias" class="mbn-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categorías</span></a>
+    <button class="mbn-item mbn-center" id="mbnSearchBtn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+    <button class="mbn-item" id="mbnCart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span>Carrito</span></button>
+    <a href="https://wa.me/573136988660" class="mbn-item" target="_blank"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>WA</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
